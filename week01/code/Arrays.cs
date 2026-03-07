@@ -13,6 +13,12 @@ public static class Arrays
         // step by step before you write the code. The plan should be clear enough that it could
         // be implemented by another person.
 
+        // Plan:
+        // 1. Create an array of doubles with size 'length'
+        // 2. Loop from index 0 to length - 1
+        // 3. At each index i, store number * (i + 1) to get the (i+1)th multiple
+        // 4. Return the filled array
+
         double[] result = new double[length];
         for (int i = 0; i < length; i++)
         {
